@@ -95,7 +95,7 @@ p{text-wrap:pretty}
   <h1>Every crash, <span>on record.</span></h1>
   <div class="stage" id="demo">
    <div class="vid"><video src="demo.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video></div>
-   <p class="cap">Rendered example · 52 seconds</p>
+   <p class="cap">Rendered example · 55 seconds</p>
   </div>
  </div>
 </header>
@@ -223,6 +223,23 @@ p{text-wrap:pretty}
 }
 </script>
 <style>
+.next{background:#06262E;color:#fff;padding:clamp(48px,7vw,80px) 0}
+.next-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,64px);align-items:start}
+.next p{color:var(--soft);font-size:18px;line-height:1.6}
+.next .note{font-size:14px;color:var(--mute);margin-top:12px}
+@media (max-width:860px){.next-g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="next" aria-labelledby="next-t">
+ <div class="w next-g">
+  <div><span class="kick">Where we're going</span><h2 id="next-t">Bigger than crashes.</h2></div>
+  <div>
+   <p>The same drones will go on to survey hail and storm damage across whole suburbs, help recover stolen and hijacked vehicles, spot fires before they reach insured homes, and turn road data into better pricing. Insurers who join now grow with it.</p>
+   <p class="note">Future plans, not part of the 2027 offer.</p>
+  </div>
+ </div>
+</section>
+
+<style>
 .who{background:#F4F7F8;color:#0B1118;color-scheme:light;padding:clamp(48px,7vw,80px) 0;border-top:1px solid #E2DED8}
 .who-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,64px);align-items:start}
 .who .kick{color:#0F7D90}
@@ -239,9 +256,10 @@ p{text-wrap:pretty}
 </style>
 <section class="who" aria-labelledby="who-t">
  <div class="w who-g">
-  <div><span class="kick">Who's behind it</span><h2 id="who-t">Built in South Africa, for South African roads.</h2></div>
+  <div><span class="kick">Who's behind it</span><h2 id="who-t">Starting on South African roads.</h2></div>
   <div>
-   <p>Tambora Technologies is a South African robotics company. We build TamboraAI, the software that lets our drones fly themselves and understand what is happening on the ground, and we're adding an insurance layer to it for 2027.</p>
+   <p>Tambora Technologies is a robotics company building TamboraAI, the software that lets our drones fly themselves and understand what is happening on the ground. We're adding an insurance layer to it for 2027.</p>
+   <p>We're starting in South Africa, where road safety and insurance fraud are among the hardest problems to solve, and building it to work anywhere.</p>
    <p>Licensed remote pilots supervise every flight, and every system is designed around POPIA.</p>
    <div class="who-c"><span class="tm2"><svg viewBox="22 34 156 142" aria-hidden="true"><path d="M22 34H93V176H67V62H22Z M107 34H178V62H133V176H107Z"/></svg></span><div><b>Ben Hendrikse, Co-founder</b><a href="mailto:Ben@flytambora.com">Ben@flytambora.com</a></div></div>
   </div>
