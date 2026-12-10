@@ -138,21 +138,33 @@ p{text-wrap:pretty}
 .gets i{width:28px;height:28px;border-radius:50%;background:var(--aqua);position:relative;margin-top:2px}
 .gets i::after{content:"";position:absolute;left:8px;top:8px;width:11px;height:6px;border-left:2.5px solid #06262E;border-bottom:2.5px solid #06262E;transform:rotate(-45deg)}
 .og .b1{margin-top:28px}
+.ways{display:grid;gap:16px}
+.way{border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:20px;background:rgba(255,255,255,.04)}
+.way.main{background:rgba(143,227,238,.10);border-color:rgba(143,227,238,.45)}
+.way .tag{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--aqua);margin-bottom:14px}
+.way .gets li{background:transparent;border:0;padding:8px 0}
+.way .by{margin-top:10px;font-size:14px;color:var(--mute)}
 @media (max-width:860px){.og{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="offer" id="offer" aria-labelledby="of-t">
  <div class="w og">
   <div>
-   <span class="kick">Waiting list</span>
-   <h2 id="of-t">The first three insurers on the waiting list get the best deal we'll ever offer.</h2>
-   <p>We go live on highways in Gauteng and the Western Cape at the end of October 2027. Sign by 30 April 2027 to be one of the first three.</p>
+   <span class="kick">Early partners</span>
+   <h2 id="of-t">Three insurers will shape this first.</h2>
+   <p>We go live on highways in Gauteng and the Western Cape at the end of October 2027. Three early partners test it with us from May, free, and lock in our best rate.</p>
    <a class="b1" href="#sign-on">Sign on</a>
   </div>
-  <ul class="gets">
-   <li><i></i><div><b>Free during testing</b><span>The full service at no cost from May to September 2027.</span></div></li>
-   <li><i></i><div><b>50% off for two years</b><span>Half price for your first two years after go-live.</span></div></li>
-   <li><i></i><div><b>Early access</b><span>Every crash report and monthly result from the first day of testing.</span></div></li>
-  </ul>
+  <div class="ways">
+   <div class="way main">
+    <span class="tag">Early partners · 3 places</span>
+    <ul class="gets">
+     <li><i></i><div><b>Free during testing</b><span>The full service at no cost from May to September 2027.</span></div></li>
+     <li><i></i><div><b>Early partner rate, locked for two years</b><span>Our best rate, held from go-live.</span></div></li>
+     <li><i></i><div><b>Help shape it</b><span>Input into the reports, and first access to new routes.</span></div></li>
+    </ul>
+    <p class="by">Sign by 30 April 2027.</p>
+   </div>
+  </div>
  </div>
 </section>
 
@@ -169,6 +181,11 @@ p{text-wrap:pretty}
 .call i svg{width:22px;height:22px;fill:none;stroke:#0F7D90;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .form{border:1px solid #E2DED8;border-top:6px solid var(--teal);border-radius:16px;padding:clamp(22px,3vw,34px);box-shadow:0 24px 60px rgba(11,17,24,.08)}
 .f{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.pick{border:0;margin:0 0 18px;padding:0;display:grid;gap:8px}
+.pick legend{font-size:14px;font-weight:600;margin-bottom:8px}
+.pick label{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:1px solid #CBD2DA;border-radius:8px;font-size:16px;cursor:pointer}
+.pick label:has(input:checked){border-color:var(--teal);background:#E6F5F8}
+.pick input{width:18px;height:18px;accent-color:#138A9E}
 .f span{font-size:14px;font-weight:600}
 .f input{font:16px Figtree,sans-serif;color:#0B1118;background:#fff;border:1px solid #CBD2DA;border-radius:8px;padding:12px 14px;min-height:50px;width:100%}
 .f input:focus{outline:2px solid var(--t-hi);outline-offset:1px;border-color:var(--teal)}
